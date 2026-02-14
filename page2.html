@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>username checker</title>
+    <meta name="description" content="Check your username easily with Username Checker!">
+<meta name="keywords" content="username checker, username validation, check username">
+<meta name="author" content="Your Name">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+
+        #welcomeMessage {
+            font-size: 22px; /* smaller text */
+            margin-top: 20px; /* little space from top */
+        }
+    </style>
+</head>
+
+<body>
+
+<h1 id="welcomeMessage"></h1>
+
+<script>
+    const username = localStorage.getItem("username");
+
+    if (username) {
+        document.getElementById("welcomeMessage").textContent =
+            "Welcome, " + username + " ☺️";
+    } else {
+        window.location.href = "index.html";
+    }
+</script>
+
+</body>
+</html>
